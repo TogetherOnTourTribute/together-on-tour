@@ -1,121 +1,138 @@
-import type { Metadata } from "next";
-import "./globals.css";
-
-export const metadata: Metadata = {
-  title: "Together On Tour | Harry Styles Tribute Nederland",
-  description:
-    "Together On Tour is een professionele Harry Styles tribute act in Nederland. Boek Joey voor festivals, evenementen, theaters en privéshows.",
-  keywords: [
-    "Harry Styles tribute",
-    "Harry Styles tribute Nederland",
-    "Harry Styles imitator",
-    "tribute act Nederland",
-    "Together On Tour",
-    "Harry Styles show boeken",
-  ],
-};
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function Home() {
   return (
-    <html lang="nl">
-      <body className="min-h-full flex flex-col bg-black text-white">
+    <main className="bg-black text-white">
 
-        <header className="fixed top-0 z-50 w-full bg-black/80 backdrop-blur">
-          <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      {/* Hero */}
+      <section className="flex min-h-screen items-center justify-center px-6 text-center">
+        <div className="max-w-4xl">
 
-            <div className="text-xl font-bold tracking-wide">
-              TOGETHER ON TOUR
-            </div>
+          <h1 className="text-5xl font-bold tracking-[0.2em] md:text-7xl">
+            TOGETHER ON TOUR
+          </h1>
 
-            <div className="flex gap-6 text-sm">
-              <a href="/" className="hover:text-yellow-400">
-                Home
-              </a>
+          <h2 className="mt-6 text-2xl font-semibold text-yellow-400 md:text-4xl">
+            A Tribute to Harry Styles
+          </h2>
 
-              <a href="/over-ons" className="hover:text-yellow-400">
-                Over ons
-              </a>
+          <p className="mx-auto mt-8 max-w-2xl text-lg text-gray-300">
+            Beleef de grootste hits van Harry Styles tijdens een energieke
+            live show vol muziek, entertainment en interactie met het publiek.
+            Joey brengt de sfeer en uitstraling van Harry Styles tot leven in
+            een professionele tribute show.
+          </p>
 
-              <a href="/show" className="hover:text-yellow-400">
-                De show
-              </a>
-
-              <a href="/fotos" className="hover:text-yellow-400">
-                Foto's
-              </a>
-
-              <a href="/contact" className="hover:text-yellow-400">
-                Contact
-              </a>
-            </div>
-
-          </nav>
-        </header>
-
-
-        <main className="flex-1 pt-20">
-          {children}
-        </main>
-
-
-        <footer className="border-t border-neutral-800 bg-neutral-950 px-6 py-10 text-center">
-
-          <div className="flex justify-center gap-6 text-3xl">
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
 
             <a
-              href="https://www.instagram.com/togetherontourtribute"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-yellow-400"
+              href="/contact"
+              className="rounded-full bg-yellow-400 px-8 py-3 font-bold text-black transition hover:bg-yellow-300"
             >
-              📷
+              Boek de show
             </a>
 
             <a
-              href="mailto:TogetherOnTourTribute@outlook.com"
-              className="hover:text-yellow-400"
+              href="/fotos"
+              className="rounded-full border border-white px-8 py-3 transition hover:bg-white hover:text-black"
             >
-              ✉️
-            </a>
-
-            <a
-              href="https://www.tiktok.com/@togetherontourtribute"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-yellow-400"
-            >
-              ♪
-            </a>
-
-            <a
-              href="https://www.youtube.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-yellow-400"
-            >
-              ▶️
+              Bekijk foto's
             </a>
 
           </div>
 
+        </div>
+      </section>
 
-          <p className="mt-8 text-sm text-gray-400">
-            © {new Date().getFullYear()} Together On Tour. Alle rechten voorbehouden.
-          </p>
 
-          <p className="mx-auto mt-3 max-w-2xl text-xs text-gray-500">
-            Het is niet toegestaan om teksten, ontwerpen, afbeeldingen, logo's
-            of andere onderdelen van deze website zonder toestemming te kopiëren,
-            verspreiden of gebruiken.
-          </p>
+      {/* Over de show */}
+      <section className="mx-auto max-w-6xl px-6 py-20">
 
-        </footer>
+        <h2 className="text-center text-3xl font-bold md:text-5xl">
+          De show
+        </h2>
 
-      </body>
-    </html>
+        <p className="mx-auto mt-8 max-w-3xl text-center text-gray-300">
+          Together On Tour brengt een complete tribute-ervaring met de grootste
+          hits van Harry Styles. Van energieke performances tot interactie met
+          het publiek: iedere show wordt een unieke belevenis.
+        </p>
+
+      </section>
+
+
+      {/* Waarom Together On Tour */}
+      <section className="bg-neutral-950 px-6 py-20">
+
+        <div className="mx-auto max-w-6xl">
+
+          <h2 className="text-center text-3xl font-bold md:text-5xl">
+            Waarom Together On Tour?
+          </h2>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-4">
+
+            <div className="rounded-xl border border-neutral-800 p-6 text-center">
+              <h3 className="font-bold text-yellow-400">
+                Live Entertainment
+              </h3>
+              <p className="mt-3 text-sm text-gray-400">
+                Een energieke show vol muziek en beleving.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-neutral-800 p-6 text-center">
+              <h3 className="font-bold text-yellow-400">
+                Professionele Show
+              </h3>
+              <p className="mt-3 text-sm text-gray-400">
+                Een complete tribute-ervaring voor evenementen.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-neutral-800 p-6 text-center">
+              <h3 className="font-bold text-yellow-400">
+                Greatest Hits
+              </h3>
+              <p className="mt-3 text-sm text-gray-400">
+                De bekendste nummers van Harry Styles.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-neutral-800 p-6 text-center">
+              <h3 className="font-bold text-yellow-400">
+                Voor Iedereen
+              </h3>
+              <p className="mt-3 text-sm text-gray-400">
+                Geschikt voor festivals, theaters en privéshows.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      {/* Boekingsblok */}
+      <section className="px-6 py-20 text-center">
+
+        <h2 className="text-3xl font-bold md:text-5xl">
+          Klaar voor een onvergetelijke show?
+        </h2>
+
+        <p className="mx-auto mt-6 max-w-2xl text-gray-300">
+          Neem contact op met Together On Tour voor boekingen en mogelijkheden.
+        </p>
+
+        <a
+          href="/contact"
+          className="mt-8 inline-block rounded-full bg-yellow-400 px-10 py-4 font-bold text-black transition hover:bg-yellow-300"
+        >
+          Neem contact op
+        </a>
+
+      </section>
+
+    </main>
   );
 }
